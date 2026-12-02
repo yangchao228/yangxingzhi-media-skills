@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "note": "本仓不自带外部第三方 skill 的源码，只记录来源与安装方式。技能本体安装在用户级目录，不进 git。",
+  "skills": [
+    {
+      "name": "baoyu-xhs-images",
+      "repo": "JimLiu/baoyu-skills",
+      "ref": "",
+      "subpath": "baoyu-xhs-images",
+      "targets": ["workbuddy", "codex"],
+      "license": "unclear",
+      "licenseNote": "上游目录内没有 LICENSE 文件，SKILL.md 只给了 homepage。商单或对外交付前先向上游确认授权。",
+      "projectConfig": ".baoyu-skills/baoyu-xhs-images/EXTEND.md",
+      "sizeHint": "约 168K"
+    },
+    {
+      "name": "huashu-design",
+      "repo": "alchaincyf/huashu-design",
+      "ref": "",
+      "subpath": ".",
+      "targets": ["agents", "claude"],
+      "license": "personal-use-only",
+      "licenseNote": "Personal Use Only：个人创作与派生可用（需注明来源）；公司或团队工具链集成、商单交付、付费产品须事先取得作者书面授权。",
+      "projectConfig": null,
+      "sizeHint": "约 31M，其中 assets 占 30M"
+    }
+  ]
+}
